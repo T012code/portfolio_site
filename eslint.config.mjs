@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Remotion/Blender marketing projects have their own toolchain.
+    "marketing/**",
   ]),
 ]);
 
