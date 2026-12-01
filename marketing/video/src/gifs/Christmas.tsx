@@ -5,7 +5,7 @@ import { C, display, FONT } from "../theme";
 // Seamless loop: every motion is periodic over the composition length.
 const TAU = Math.PI * 2;
 
-const Snow: React.FC<{ count: number }> = ({ count }) => {
+export const Snow: React.FC<{ count: number }> = ({ count }) => {
   const f = useCurrentFrame();
   const { durationInFrames: D, width: W, height: H } = useVideoConfig();
   return (
@@ -41,7 +41,7 @@ const Snow: React.FC<{ count: number }> = ({ count }) => {
 
 const BULB_COLORS = [C.pop, C.sky, "oklch(70% 0.19 263)", "white"];
 
-const Garland: React.FC = () => {
+export const Garland: React.FC = () => {
   const f = useCurrentFrame();
   const { durationInFrames: D, width: W, height: H } = useVideoConfig();
   const dy = H > 1080 ? 230 : 0; // clear of the Stories header in vertical

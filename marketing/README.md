@@ -11,6 +11,7 @@ it is excluded from TypeScript (`tsconfig.json`), ESLint (`eslint.config.mjs`) a
 | `exports/layo-advert.mp4` | 23.5s advert, 1920×1080, music + sound effects | 4.4 MB |
 | `exports/seasonal/layo-Christmas.{gif,mp4}` | Christmas loop, square (GIF 720px, MP4 1080px) | |
 | `exports/seasonal/layo-NewYear.{gif,mp4}` | New Year loop (2026 → 2027), square | |
+| `exports/seasonal/layo-NewMonthDec.{gif,mp4}` | Happy New Month, December: calendar flips Nov 30 → Dec 1, snow and lights | |
 | `exports/seasonal/layo-*Story.{gif,mp4}` | Vertical 9:16 versions for Stories / Status | |
 
 Use the MP4s on Instagram, WhatsApp and LinkedIn (sharper, smaller); the GIFs where a real GIF is needed.
@@ -40,7 +41,7 @@ cd marketing/video
 npm install
 npm run dev              # Remotion Studio: preview and tweak every scene
 npm run render:advert    # → out/layo-advert.mp4
-npm run render:seasonal  # → out/Christmas.mp4, NewYear.mp4, ChristmasStory.mp4, NewYearStory.mp4
+npm run render:seasonal  # → out/<Composition>.mp4 for every seasonal loop
 ```
 
 GIFs are made from the MP4s with an optimised palette:
