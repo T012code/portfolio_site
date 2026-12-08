@@ -49,3 +49,8 @@ AGENTS.md
 marketing/ads/out/work-*/
 marketing/ads/out/.*hf-transaction*/
 marketing/ads/flyers/.*.build.html
+
+# Local assistant settings stay on each machine
+CL[A]UDE.md
+CL[A]UDE.local.md
+.cl[a]ude/
