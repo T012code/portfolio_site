@@ -1,6 +1,7 @@
 import { ArrowUpRightIcon } from "@phosphor-icons/react/ssr";
 import Image from "next/image";
 import { Reveal } from "@/components/motion/Reveal";
+import { ButtonAnchor } from "@/components/ui/Button";
 import { TechIcon } from "@/components/ui/TechIcon";
 import styles from "./ProjectGrid.module.css";
 
@@ -13,6 +14,8 @@ export type ProjectItem = {
   image: string | null;
   imageAlt: string;
   url: string | null;
+  logo: string | null;
+  download: { url: string; label: string } | null;
 };
 
 type Props = {
@@ -22,7 +25,8 @@ type Props = {
   feature?: boolean;
 };
 
-// Project cards: image, title, role, summary and stack. Cards with a live site link out.
+// Project cards: image, title, role, summary and stack. Cards with a live site link out;
+// cards with a file to download get a download button.
 export function ProjectGrid({ projects, headingLevel = 3, feature = false }: Props) {
   const Heading = headingLevel === 2 ? "h2" : "h3";
 
@@ -43,7 +47,8 @@ export function ProjectGrid({ projects, headingLevel = 3, feature = false }: Pro
             </div>
             <div className={styles.body}>
               <div className={styles.head}>
-                <div>
+                {p.logo ? <Image src={p.logo} alt="" width={44} height={44} className={styles.logo} /> : null}
+                <div className={styles.heading}>
                   <Heading className={styles.title}>
                     {p.url ? (
                       <a href={p.url} target="_blank" rel="noopener" className={styles.titleLink}>
@@ -71,6 +76,13 @@ export function ProjectGrid({ projects, headingLevel = 3, feature = false }: Pro
                   </li>
                 ))}
               </ul>
+              {p.download ? (
+                <div className={styles.actions}>
+                  <ButtonAnchor href={p.download.url} variant="secondary" icon="download" rel="noopener">
+                    {p.download.label}
+                  </ButtonAnchor>
+                </div>
+              ) : null}
             </div>
           </article>
         </li>
