@@ -112,7 +112,7 @@ export function emailLayout({ brand, body, footer, label, toVisitor }: Layout) {
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
 <td class="brandcell" style="vertical-align:middle"><table role="presentation" cellpadding="0" cellspacing="0"><tr>
 <td style="padding-right:12px;vertical-align:middle"><img src="${SITE_URL}/apple-icon" width="40" height="40" alt="" style="display:block;border:0;border-radius:10px"></td>
-<td style="vertical-align:middle;font:700 20px/1.1 ${FONT};letter-spacing:-0.01em;color:#ffffff">${escapeHtml(brand)}<br><span style="font:500 12px/1.4 ${FONT};letter-spacing:0.02em;color:#dbe6ff">${escapeHtml(site)}</span></td>
+<td style="vertical-align:middle;font:700 20px/1.1 ${FONT};letter-spacing:-0.01em;color:#ffffff">${escapeHtml(brand)}<br><a href="${SITE_URL}" style="font:500 12px/1.4 ${FONT};letter-spacing:0.02em;color:#ffffff;text-decoration:none">${escapeHtml(site)}</a></td>
 </tr></table></td>
 ${pill}
 </tr></table></td></tr>

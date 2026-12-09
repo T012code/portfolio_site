@@ -24,6 +24,8 @@ export function toProjectItem(p: Project): ProjectItem {
     image: mediaUrl(p.image_path),
     imageAlt: p.image_alt || `${p.title} preview`,
     url: p.live_url,
+    logo: mediaUrl(p.logo_path),
+    download: p.download_url ? { url: p.download_url, label: p.download_label || "Download" } : null,
   };
 }
 

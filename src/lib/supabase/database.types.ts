@@ -126,11 +126,14 @@ export type Database = {
       projects: Table<
         {
           created_at: string;
+          download_label: string;
+          download_url: string | null;
           featured: boolean;
           id: string;
           image_alt: string;
           image_path: string | null;
           live_url: string | null;
+          logo_path: string | null;
           published: boolean;
           role: string;
           slug: string;

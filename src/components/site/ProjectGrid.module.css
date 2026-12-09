@@ -79,6 +79,19 @@
   gap: var(--space-3);
 }
 
+.logo {
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: var(--radius-sm);
+  object-fit: contain;
+}
+
+.heading {
+  flex: 1;
+  min-width: 0;
+}
+
 .title {
   font-size: var(--text-h3);
   line-height: 1.15;
@@ -153,6 +166,13 @@
   background: var(--color-surface);
   font-size: var(--text-label);
   font-weight: 500;
+}
+
+/* Sits above the card-wide link so both stay clickable. */
+.actions {
+  position: relative;
+  z-index: 2;
+  margin-top: var(--space-1);
 }
 
 .stack li svg {
